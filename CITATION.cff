@@ -1,0 +1,23 @@
+# Update the paper reference and dataset DOI after release.
+cff-version: 1.2.0
+message: "If you use RadarYOLO Benchmark, please cite this software using these metadata."
+type: software
+title: "RadarYOLO Benchmark"
+abstract: >-
+  A reproducible single-class radar target detection benchmark built from
+  IQ_2035 radar data, jet RGB rendering, YOLO tile training, and full-frame
+  Pd/Pfa/FAR evaluation.
+authors:
+  - family-names: "Fang"
+    given-names: "Tian"
+    email: "pat-fang@outlook.com"
+    website: "https://github.com/Pat-Fang"
+repository-code: "https://github.com/Pat-Fang/RadarYOLO-Benchmark"
+url: "https://github.com/Pat-Fang/RadarYOLO-Benchmark"
+license: "AGPL-3.0-only"
+keywords:
+  - radar target detection
+  - YOLO benchmark
+  - IQ radar data
+  - object detection
+  - reproducibility

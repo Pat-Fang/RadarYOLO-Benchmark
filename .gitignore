@@ -1,0 +1,73 @@
+# Generated datasets and raw radar inputs
+*.dat
+*.npy
+*.npz
+*.h5
+data/
+03_dataset/images/
+03_dataset/labels/
+03_dataset/fullframe_gt.json
+03_dataset/dataset.yaml
+01_manifest/frames.csv
+01_manifest/tiles_index.csv
+01_manifest/scene_meta/
+02_rendered/
+05_eval/**/per_frame.csv
+05_eval/**/per_scene.csv
+05_eval/**/metrics_by_conf.csv
+
+# Model weights, training outputs and raw predictions
+04_models/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+*.torchscript
+*.cache
+
+# Logs and temporary files
+_work_tmp/
+*.log
+*.tmp
+*.pid
+*.bak
+env_snapshot.txt
+requirements-lock.txt
+SHA256SUMS_tiles.txt
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Secrets and local environment overrides
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Editors, operating systems and archives
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+build/
+dist/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar

@@ -1,0 +1,35 @@
+{
+  "reference_dir": "多模态数据解析",
+  "n_reference_png": 191,
+  "n_shape_ok": 191,
+  "match_le2_min": 0.869774,
+  "match_le2_mean": 0.919382,
+  "missing": [],
+  "by_scene": {
+    "20260724091846_2035_AT_413512840_1": {
+      "n": 51,
+      "shape_ok": 51,
+      "match_le2_min": 0.869774,
+      "match_le2_mean": 0.891253
+    },
+    "20260724093139_2035_AT_413333140_1": {
+      "n": 13,
+      "shape_ok": 13,
+      "match_le2_min": 0.942894,
+      "match_le2_mean": 0.96673
+    },
+    "20260724145203_2035_AT_413274940_1": {
+      "n": 75,
+      "shape_ok": 75,
+      "match_le2_min": 0.877161,
+      "match_le2_mean": 0.923686
+    },
+    "20260725084830_2035_AT_413549430_1": {
+      "n": 52,
+      "shape_ok": 52,
+      "match_le2_min": 0.925029,
+      "match_le2_mean": 0.928927
+    }
+  },
+  "note": "clean_pixel_match_le2 = fraction of data-area pixels whose max RGB channel difference to the reference PNG is <= 2/255. Remaining pixels are reference overlay lines/markers/text drawn on top of the data area."
+}

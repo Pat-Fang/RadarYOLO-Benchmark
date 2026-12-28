@@ -1,0 +1,6 @@
+# Default code owner. Add maintainers here after they accept write access.
+* @Pat-Fang
+
+/.github/ @Pat-Fang
+/06_scripts/ @Pat-Fang
+/tests/ @Pat-Fang

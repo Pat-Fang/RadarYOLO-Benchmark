@@ -1,0 +1,18 @@
+# Core Python dependencies for RadarYOLO Benchmark.
+# Tested with Python 3.9.25, CUDA 12.8, and PyTorch 2.8.0+cu128.
+#
+# Install CUDA-enabled PyTorch first:
+#   pip install torch==2.8.0+cu128 torchvision==0.23.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+#
+# Then install the remaining pinned dependencies:
+#   pip install -r requirements.txt
+#
+# See docs/ENVIRONMENT.md for full setup and GPU requirements.
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+ultralytics==8.4.155
+numpy==2.0.2
+opencv-python==5.0.0.93
+pillow==11.3.0
+matplotlib==3.9.4
+PyYAML==6.0.3
